@@ -1,0 +1,21 @@
+/.agents
+/.vscode
+/execplan
+/.deps/
+
+# Restored from STM32CubeG4 v1.5.2; see README.md.
+/firmware/code -g474/Drivers/CMSIS/
+
+# Keil MDK build outputs.
+/firmware/code -g474/MDK-ARM/SuperCap/
+/firmware/code -g474/MDK-ARM/*.lst
+/firmware/code -g474/MDK-ARM/*.log
+
+# Keil per-user IDE and debugger state.
+/firmware/code -g474/MDK-ARM/*.uvguix.*
+/firmware/code -g474/MDK-ARM/*.uvoptx
+/firmware/code -g474/MDK-ARM/.vscode/
+/firmware/code -g474/MDK-ARM/DebugConfig/
+/firmware/code -g474/MDK-ARM/EventRecorderStub.scvd
+/firmware/code -g474/MDK-ARM/JLinkLog.txt
+/firmware/code -g474/MDK-ARM/JLinkSettings.ini
